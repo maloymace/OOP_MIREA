@@ -1,0 +1,3 @@
+/Users/maloymace/CLionProjects/OOPD1/cmake-build-debug/CMakeFiles/rebuild_cache.dir
+/Users/maloymace/CLionProjects/OOPD1/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/maloymace/CLionProjects/OOPD1/cmake-build-debug/CMakeFiles/OOPD1.dir
